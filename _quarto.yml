@@ -6,6 +6,7 @@ project:
     - arxiv-logomark-small.svg
     - googlescholar.svg
     - orcid.svg
+    - CNAME
 
 website:
   title: "Francisco Calvillo"
