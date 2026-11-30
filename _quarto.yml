@@ -21,6 +21,8 @@ website:
         href: publications.qmd
       - text: Teaching
         href: teaching.qmd
+      - text: Phd Thesis
+        href: https://theses.hal.science/tel-05881600/
       - text: CV
         href: CVweb.pdf
         target: _blank
