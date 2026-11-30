@@ -9,7 +9,7 @@ project:
 
 website:
   title: "Francisco Calvillo"
-  site-url: "https://fcalvillomarmaneu.github.io/"
+  site-url: "https://franciscocalvillo.es/"
   description: "Academic website of Francisco Calvillo, PhD in Mathematics."
   navbar:
     background: light
