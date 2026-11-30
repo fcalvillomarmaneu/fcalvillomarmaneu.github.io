@@ -22,6 +22,11 @@ Simon Briend, Francisco Calvillo, Gábor Lugosi
 
 ### 2026
 
+**Temporal Inhomogeneous Random Graphs**
+Sofiya Burova, Francisco Calvillo
+Preprint (2026).
+[arxiv:2611.32717](https://arxiv.org/abs/2611.32717)
+
 **Testing properties of trees in graphical models with covariance queries**  
 Sofiya Burova, Francisco Calvillo, Gábor Lugosi, Piotr Zwiernik  
 Preprint (2026).  
