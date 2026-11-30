@@ -2,5 +2,5 @@
 title: "Contact"
 ---
 
-- **Email:** francisco [dot] calvillo [at] upf.edu
+- **Email:** f [at] franciscocalvillo [dot] es
 
