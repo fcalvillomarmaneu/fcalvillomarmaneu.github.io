@@ -31,7 +31,7 @@ website:
         href: contact.qmd
     right:
       - text: "![](/googlescholar.svg){height=1.2em}"
-        href: https://scholar.google.com/citations?user=7EGKdOsAAAAJ
+        href: https://scholar.google.es/citations?hl=es&user=RP4sDd0AAAAJ&view_op=list_works&gmla=AN_4Zu_U0JB0EjLTS_aVlB6UcVZnH5YFey-bTU4-AhM_Q6KfljjswbAHQDrsP_e8Y8jMrL9TCH5xBFunqUZzjqzbgeS7af8XfXPsC_O6
         target: _blank
 
       - text: "![](/arxiv-logomark-small.svg){height=1.2em}"
